@@ -762,8 +762,8 @@ a.ln:hover .lk-t, a.ln:focus-visible .lk-t { --g1: 0px; }
       new FormData(form).forEach(function (v, k) { data[k] = data[k] ? data[k] + ', ' + v : v; });
       data._subject = (form.id === 'pform' ? 'Portfolio request' : 'New message') + ' from parttime.marketing';
       data._template = 'table'; data._captcha = 'false'; data.page = location.pathname;
-      fetch('https://formsubmit.co/ajax/Matt@parttime.marketing', {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      fetch('https://script.google.com/macros/s/AKfycbzyWkTjDf3f0r_8D6kOOEIiC1_zk-t0qCUmz3AsTMe4NG65pI-dk4T-NzMPLnxvTLkPHg/exec', {
+        method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(data)
       }).then(function (r) {
         return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || r.status); });
