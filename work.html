@@ -788,7 +788,7 @@ a.ln:hover .lk-t, a.ln:focus-visible .lk-t { --g1: 0px; }
       form.dataset.busy = '1'; if (btn) btn.disabled = true; if (fail) fail.hidden = true;
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = data[k] ? data[k] + ', ' + v : v; });
-      data._subject = (form.id === 'pform' ? 'Portfolio request' : 'New message') + ' from parttime.marketing';
+      data._subject = form.id === 'pform' ? 'PTM website portfolio request' : 'PTM website message';
       data._template = 'table'; data._captcha = 'false'; data.page = location.pathname;
       fetch('https://script.google.com/macros/s/AKfycbzyWkTjDf3f0r_8D6kOOEIiC1_zk-t0qCUmz3AsTMe4NG65pI-dk4T-NzMPLnxvTLkPHg/exec', {
         method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
