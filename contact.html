@@ -89,9 +89,10 @@ img { display: block; max-width: 100%; }
 .row.burst-row { padding-top: .3em; }
 /* On ink the brighter green carries the arrows; text green is only for paper */
 .menu .arr, .night .arr, .foot .arr { color: var(--accent); }
-.peep img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(100% 0 0 0); transition: clip-path .9s var(--ease-io); }
-.peep img.on { clip-path: inset(0 0 0 0); }
-.peep img.out { clip-path: inset(0 0 100% 0); }
+@property --sw { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.peep img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; --sw: 0deg; -webkit-mask: conic-gradient(from 90deg, #000 var(--sw), transparent calc(var(--sw) + .6deg)); mask: conic-gradient(from 90deg, #000 var(--sw), transparent calc(var(--sw) + .6deg)); transition: --sw 1.1s var(--ease-io); }
+.peep img.on { --sw: 271deg; }
+.peep img.out { --sw: 271deg; transition: none; }
 .m-only { display: none; }
 
 /* S1 hero */
@@ -605,7 +606,7 @@ a.ln:hover .lk-t, a.ln:focus-visible .lk-t { --g1: 0px; }
       var box = st.el;
       function go() {
         var old = box.querySelector('img.on'); box.appendChild(nx); void nx.offsetWidth; nx.classList.add('on');
-        if (old) { old.classList.remove('on'); old.classList.add('out'); setTimeout(function () { old.remove(); }, 1000); }
+        if (old) { old.classList.remove('on'); old.classList.add('out'); setTimeout(function () { old.remove(); }, 1300); }
       }
       (nx.decode ? nx.decode() : Promise.resolve()).then(go, go);
     }
