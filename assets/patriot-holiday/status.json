@@ -1,9 +1,9 @@
 {
- "checkedAt": "2026-12-10T22:30:57+00:00",
+ "checkedAt": "2026-12-10T22:32:38+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -56,14 +56,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW44872829": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -116,7 +116,7 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:57 P.M."
@@ -183,7 +183,7 @@
    }
   },
   "1ZXG9979YW52561480": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -236,14 +236,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW83309098": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -296,14 +296,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW45722775": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -356,14 +356,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW41272205": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -416,14 +416,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW26491211": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -476,14 +476,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW41679035": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -536,7 +536,7 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
@@ -603,7 +603,7 @@
    }
   },
   "1ZXG9979YW28203984": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -656,14 +656,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:57 P.M."
    }
   },
   "1ZW2J4600331247134": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground",
    "milestones": [
@@ -716,14 +716,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZW2J4600304865982": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground",
    "milestones": [
@@ -776,14 +776,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW14039849": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -836,14 +836,14 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW81002823": {
-   "state": "exception",
+   "state": "transit",
    "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -896,7 +896,7 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
     "location": "",
     "date": "12/10/2026",
     "time": "3:56 P.M."
