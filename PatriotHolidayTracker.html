@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Patriot Holiday Gift Tracker</title>
+<meta name="description" content="Live UPS status for every Patriot Broadband Technologies holiday gift box.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://parttime.marketing/PatriotHolidayTracker">
+<meta property="og:title" content="Patriot Holiday Gift Tracker">
+<meta property="og:description" content="Live UPS status for all 15 holiday gift boxes.">
+<meta property="og:image" content="https://parttime.marketing/assets/patriot-holiday/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0C153C">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YYDB0JGZ7C"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-YYDB0JGZ7C');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zpitdd5peh");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Lato:wght@300;400;700&display=swap">
+<style>
+:root{
+  --ground:#F5F5F5; --surface:#E5E8E8; --ink:#5C686A; --dark:#1F2323;
+  --teal:#1E6171; --teal2:#288196; --navy:#0C153C; --cyan:#56C8E2; --ice:#CCEAF2;
+  --lime:#69D100; --alert:#B3261E;
+  --serif:"Hedvig Letters Serif",Cambria,Georgia,serif; --sans:Lato,Calibri,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 18px/1.3 var(--sans)}
+a{color:inherit}
+.wrap{width:100%;max-width:1145px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.u{position:relative;display:inline-block;white-space:nowrap}
+.u::after{content:"";position:absolute;left:.1em;width:100%;bottom:-.22em;height:.26em;background:url(/assets/patriot-holiday/brush.svg) no-repeat;background-size:100% 100%}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:var(--ground);padding:28px 0 64px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:min(37vw,500px);background:url(/assets/patriot-holiday/wave-lines.png) center bottom/100% auto no-repeat;filter:blur(1px);opacity:.9;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bar img{height:40px;width:auto;display:block}
+.bar .tag{font:700 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
+.hero h1{font-size:clamp(44px,7vw,72px);line-height:1.1;letter-spacing:-.006em;margin:72px 0 26px}
+.hero .lede{font-size:20px;line-height:1.4;max-width:46ch;color:#DCE3EA}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:52px;border-top:1px solid rgba(245,245,245,.22)}
+.stat{padding:22px 18px 4px 0}
+.stat b{display:block;font:400 56px/1 var(--serif);color:var(--ground)}
+.stat span{display:block;margin-top:10px;font:700 14px/1.25 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:#B9C6D2}
+.stat.is-done b{color:var(--lime)}
+.meter{height:6px;background:rgba(245,245,245,.16);margin-top:26px}
+.meter i{display:block;height:100%;width:0;background:var(--lime);transition:width .6s ease}
+.checked{margin-top:14px;font:300 16px/1.3 var(--sans);color:#B9C6D2}
+
+/* boxes */
+main{padding:56px 0 24px}
+.btn:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.group{margin-bottom:48px}
+.group h2{font-size:33px;line-height:1.2;color:var(--teal);margin-bottom:18px}
+.group h2 small{font:700 14px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-left:12px;vertical-align:middle}
+.list{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--surface)}
+.row,.head{display:grid;grid-template-columns:150px minmax(0,1.1fr) minmax(0,1.1fr) minmax(0,1.2fr) 132px;gap:24px;align-items:center;padding:16px 22px}
+.head{padding-top:12px;padding-bottom:12px;background:var(--ground);border-bottom:1px solid var(--surface);font:700 12px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.row+.row{border-top:1px solid var(--surface)}
+.chip{justify-self:start;font:700 13px/1 var(--sans);text-transform:uppercase;letter-spacing:.05em;padding:8px 12px;border-radius:50px;background:var(--surface);color:var(--dark);white-space:nowrap}
+.chip.delivered{background:var(--lime);color:var(--navy)}
+.chip.out{background:var(--cyan);color:var(--navy)}
+.chip.transit{background:var(--teal2);color:#fff}
+.chip.exception{background:var(--alert);color:#fff}
+.who h3{font-size:20px;line-height:1.2;color:var(--teal)}
+.co{margin-top:3px;font-size:15px;color:var(--ink)}
+.when{font:400 17px/1.25 var(--serif);color:var(--navy)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:8px 0 0;padding:0;list-style:none;max-width:180px}
+.steps li{height:5px;background:var(--surface)}
+.steps li.done{background:var(--teal2)}
+.row.delivered .steps li.done{background:var(--lime)}
+.row.exception .steps li.cur{background:var(--alert)}
+.scan{font-size:14px;line-height:1.35;color:var(--ink)}
+.act{justify-self:end;text-align:right}
+.btn{display:inline-block;font:400 14px/1 var(--sans);text-transform:uppercase;color:var(--navy);background:var(--lime);border:1px solid var(--lime);border-radius:50px;padding:11px 15px;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#5DBA00}
+.tn{display:block;margin-top:6px;font:400 11px/1.2 var(--sans);letter-spacing:.03em;color:var(--ink);white-space:nowrap}
+.note{max-width:70ch;font-size:16px;line-height:1.45;color:var(--ink);margin-top:-12px}
+
+/* gifts */
+.gifts{background:var(--surface);padding:72px 0 80px}
+.gifts h2{font-size:33px;line-height:1.2;color:var(--teal);margin-bottom:14px}
+.gifts .intro{max-width:56ch;margin-bottom:36px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0}
+.trio figure{margin:0}
+.trio img{display:block;width:100%;height:auto;aspect-ratio:4/5;background:var(--ice)}
+.trio figcaption{margin-top:14px;font-size:16px;line-height:1.4}
+.trio figcaption b{display:block;font:400 22px/1.2 var(--serif);color:var(--teal);margin-bottom:4px}
+
+footer{background:var(--navy);color:#B9C6D2;padding:40px 0 48px;font:300 16px/1.45 var(--sans)}
+footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+footer img{height:32px;width:auto;display:block;margin-bottom:16px}
+footer p{max-width:60ch}
+footer .ptm{font-size:14px}
+
+@media (max-width:1080px){.row,.head{grid-template-columns:140px minmax(0,1fr) minmax(0,1fr) 132px}.scan,.head .h-scan{display:none}}
+@media (max-width:980px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){
+  .wrap{padding:0 18px}
+  .hero{padding:20px 0 48px}
+  .bar img{height:32px}
+  .hero h1{margin-top:52px}
+  .hero .lede{font-size:18px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat b{font-size:44px}
+  .trio{grid-template-columns:1fr}
+  .head{display:none}
+  .row{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;padding:16px}
+  .row .chip{grid-column:1;grid-row:1}
+  .row .act{grid-column:2;grid-row:1;align-self:start}
+  .row .tn{display:none}
+  .row .who{grid-column:1/3;grid-row:2}
+  .row .del{grid-column:1/3;grid-row:3}
+  .group h2,.gifts h2{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){.meter i{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <img src="/assets/patriot-holiday/logo-reversed.svg" alt="Patriot Broadband Technologies" width="216" height="39">
+      <span class="tag">Holiday 2026</span>
+    </div>
+    <h1>Holiday gift <span class="u">tracker</span></h1>
+    <p class="lede">Fifteen gift boxes went to UPS on December 10. This page checks every one with UPS every 10 minutes, so you can see what has arrived and what is still on the&nbsp;way.</p>
+    <div class="stats" aria-live="polite">
+      <div class="stat is-done"><b id="n-delivered">0</b><span>Delivered</span></div>
+      <div class="stat"><b id="n-out">0</b><span>Out for delivery</span></div>
+      <div class="stat"><b id="n-transit">0</b><span>On the way</span></div>
+      <div class="stat"><b id="n-label">15</b><span>Waiting for first&nbsp;scan</span></div>
+    </div>
+    <div class="meter" role="progressbar" aria-label="Boxes delivered" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0"><i id="meter"></i></div>
+    <p class="checked" id="checked">Loading the latest from UPS</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="group" aria-labelledby="h-large">
+      <h2 id="h-large">Large boxes <small id="c-large"></small></h2>
+      <ul id="g-large" class="list" aria-labelledby="h-large"><li class="head" aria-hidden="true"><span>Status</span><span>Recipient</span><span>Delivery</span><span class="h-scan">Latest UPS scan</span><span></span></li></ul>
+    </section>
+    <section class="group" aria-labelledby="h-small">
+      <h2 id="h-small">Small boxes <small id="c-small"></small></h2>
+      <ul id="g-small" class="list" aria-labelledby="h-small"><li class="head" aria-hidden="true"><span>Status</span><span>Recipient</span><span>Delivery</span><span class="h-scan">Latest UPS scan</span><span></span></li></ul>
+    </section>
+    <p class="note">Most boxes ship UPS Ground Saver, so UPS carries them most of the way and the Postal Service makes the final stop. UPS posts a delivery estimate once it scans a box. Every card links to the full UPS tracking&nbsp;page.</p>
+  </div>
+</main>
+
+<section class="gifts" aria-labelledby="h-gifts">
+  <div class="wrap">
+    <h2 id="h-gifts">What's in the <span class="u">box</span></h2>
+    <p class="intro">Two sizes went out this year, each packed by hand with Patriot gear and the Merry &amp; Bright holiday&nbsp;card.</p>
+    <div class="trio">
+      <figure>
+        <img src="/assets/patriot-holiday/large.webp" alt="Open large gift box with a pocket camera, rangefinder, presentation remote and holiday card" width="1000" height="1250" loading="lazy">
+        <figcaption><b>Large box</b>Pocket camera, rangefinder, presentation remote and the holiday&nbsp;card.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/patriot-holiday/small.webp" alt="Open small gift box with a presentation remote, rangefinder, PB sticker and holiday card" width="1000" height="1250" loading="lazy">
+        <figcaption><b>Small box</b>Rangefinder, presentation remote, PB sticker and the holiday&nbsp;card.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/patriot-holiday/outside.webp" alt="Two closed navy gift boxes with the PB seal on the lid" width="1000" height="1250" loading="lazy">
+        <figcaption><b>Sealed and shipped</b>Every lid carries the PB seal, ready to open on&nbsp;arrival.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="/assets/patriot-holiday/logo-reversed.svg" alt="Patriot Broadband Technologies" width="216" height="39">
+      <p>Status comes straight from UPS tracking and refreshes every 10 minutes. This page is private, so please share the link only with your&nbsp;team.</p>
+    </div>
+    <p class="ptm">Built by Part Time&nbsp;Marketing</p>
+  </div>
+</footer>
+
+<script>
+const BOXES = [
+  ["L","Chris Soloski","Armstrong","Butler, PA","1ZXG9979YW68398431","Mike Grice"],
+  ["L","Gary Forrester","Antietam Broadband","Rohrersville, MD","1ZXG9979YW44872829","Mike Grice"],
+  ["L","Jeff Drapeau","Breezeline","Rochester, NH","1ZXG9979YW19817847","Mike Grice"],
+  ["L","Wesley Page","Breezeline","Stevensville, MD","1ZXG9979YW52561480","Rob Asten"],
+  ["L","Moe Persons","Burlington Telecom","Milton, VT","1ZXG9979YW83309098","Rob Asten"],
+  ["S","William (Scott) Rhoades","Breezeline","Centreville, MD","1ZXG9979YW45722775","Rob Asten"],
+  ["S","Ted McClellan","Comcast West","Denver, CO","1ZXG9979YW41272205","Mike Grice"],
+  ["S","Ken Mounarath","Comcast West","Everett, WA","1ZXG9979YW26491211","Mike Grice"],
+  ["S","Crystal Weasenforth","Breezeline","Hollywood, MD","1ZXG9979YW41679035","Rob Asten"],
+  ["S","Chase Scott","Breezeline","Hollywood, MD","1ZXG9979YW94582601","Rob Asten"],
+  ["S","Robbie Baxter","aiNet","Beltsville, MD","1ZXG9979YW28203984","Rob Asten"],
+  ["S","Gary Dorsey","aiNet","Beltsville, MD","1ZW2J4600331247134","Rob Asten"],
+  ["S","Steve Thomas","aiNet","Beltsville, MD","1ZW2J4600304865982","Rob Asten"],
+  ["S","Jared Goldstein","Comcast Central","Sarasota, FL","1ZXG9979YW14039849","Mike Grice"],
+  ["S","Ken Williams","WOW!","Powder Springs, GA","1ZXG9979YW81002823","Mike Grice"]
+];
+const LABEL = {delivered:"Delivered", out:"Out for delivery", transit:"On the way", label:"Label created", exception:"Needs a look"};
+const STEP = {label:1, transit:3, out:4, delivered:5};
+const STEPNAME = ["Label created","With UPS","On the way","Out for delivery","Delivered"];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nowidow = s => esc(s).replace(/ (\S+)$/, "&nbsp;$1");
+const fmtTn = t => t.replace(/(.{4})/g, "$1 ").trim();
+const time = t => (t || "").replace(/\./g, "").replace(/\s+/g, " ").trim();
+const mdy = d => { const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(d || ""); if (!m) return d || "";
+  return new Date(+m[3], +m[1]-1, +m[2]).toLocaleDateString("en-US", {weekday:"short", month:"short", day:"numeric"}); };
+const place = s => (s || "").replace(/,\s*US$/i, "").split(",").map(x => x.trim()).filter(Boolean).map((x, i, a) => (i === a.length - 1 && /^[A-Z]{2}$/.test(x)) ? x : x.toLowerCase().replace(/\b\w/g, c => c.toUpperCase())).join(", ");
+const nb = s => String(s || "").replace(/ /g, "\u00a0");
+const sentence = s => { s = (s || "").trim(); return s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase().replace(/\bups\b/g,"UPS").replace(/\busps\b/g,"USPS") : ""; };
+
+function stepFor(st){
+  if (!st) return 1;
+  const ms = st.milestones || [];
+  const cur = ms.findIndex(m => m.current);
+  if (cur >= 0) return cur + 1;
+  const done = ms.filter(m => m.done).length;
+  return done || STEP[st.state] || 1;
+}
+function whenLine(st){
+  if (!st) return "Checking with UPS";
+  if (st.state === "delivered") return "Delivered " + nb(mdy(st.delivered)) + (st.deliveredTime ? ", " + nb(time(st.deliveredTime)) : "");
+  if (st.state === "exception") return "UPS flagged this box";
+  if (st.state === "out") return "Arriving today" + (st.etaTime ? " " + sentence(st.etaTime).toLowerCase() : "");
+  if (st.eta) return "Expected " + nb(st.eta) + (st.etaTime ? ", " + st.etaTime.toLowerCase() : "");
+  if (st.state === "label") return "Estimate after first scan";
+  return "On its way, estimate coming soon";
+}
+function card(b, st){
+  const [size, name, co, city, tn] = b;
+  const state = st ? st.state : "label";
+  const step = stepFor(st);
+  const steps = STEPNAME.map((n,i) => `<li class="${i < step ? "done" : ""}${i === step-1 ? " cur" : ""}"></li>`).join("");
+  const scan = st && st.lastScan && st.lastScan.text
+    ? `${nowidow(sentence(st.lastScan.text).replace(/\.$/,""))}${st.lastScan.location && st.lastScan.location !== "United States" ? ", " + esc(place(st.lastScan.location)) : ""}. ${esc(mdy(st.lastScan.date))} ${esc(time(st.lastScan.time))}` : "";
+  return `<li class="row ${state}" data-state="${state}">
+    <span class="chip ${state}">${LABEL[state] || "Checking"}</span>
+    <div class="who"><h3>${nowidow(name)}</h3><p class="co">${esc(co)} · ${esc(city)}</p></div>
+    <div class="del"><p class="when">${nowidow(whenLine(st))}</p><ol class="steps" aria-label="Step ${step} of 5, ${STEPNAME[step-1]}">${steps}</ol></div>
+    <p class="scan">${scan}</p>
+    <div class="act"><a class="btn" href="https://www.ups.com/track?loc=en_US&amp;tracknum=${tn}" target="_blank" rel="noopener">Track on UPS</a><span class="tn">${fmtTn(tn)}</span></div>
+  </li>`;
+}
+let DATA = null;
+function render(){
+  const boxes = (DATA && DATA.boxes) || {};
+  const counts = {delivered:0, out:0, transit:0, label:0, exception:0};
+  const g = {L:[], S:[]};
+  for (const b of BOXES){
+    const st = boxes[b[4]];
+    counts[st ? st.state : "label"]++; g[b[0]].push(card(b, st));
+  }
+  const HEAD = document.querySelector("#g-large .head").outerHTML;
+  document.getElementById("g-large").innerHTML = HEAD + g.L.join("");
+  document.getElementById("g-small").innerHTML = HEAD + g.S.join("");
+  document.getElementById("c-large").textContent = g.L.length + (g.L.length === 1 ? " box" : " boxes");
+  document.getElementById("c-small").textContent = g.S.length + (g.S.length === 1 ? " box" : " boxes");
+  document.getElementById("h-large").parentElement.hidden = !g.L.length;
+  document.getElementById("h-small").parentElement.hidden = !g.S.length;
+  const total = g.L.length + g.S.length;
+  for (const k of ["delivered","out","label"]) document.getElementById("n-" + k).textContent = counts[k];
+  document.getElementById("n-transit").textContent = counts.transit + counts.exception;
+  document.getElementById("meter").style.width = (total ? counts.delivered / total * 100 : 0) + "%";
+  const pb = document.querySelector(".meter"); pb.setAttribute("aria-valuemax", total); pb.setAttribute("aria-valuenow", counts.delivered);
+  if (DATA && DATA.checkedAt){
+    const d = new Date(DATA.checkedAt);
+    document.getElementById("checked").textContent = (counts.delivered === total && total ? "Every box has arrived. " : "") +
+      "Last checked with UPS " + d.toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"});
+  }
+}
+async function load(){
+  try {
+    const r = await fetch("/assets/patriot-holiday/status.json?t=" + Date.now(), {cache:"no-store"});
+    if (r.ok) DATA = await r.json();
+  } catch (e) {}
+  if (!DATA) document.getElementById("checked").textContent = "UPS status is loading slowly. Every Track on UPS button still works.";
+  render();
+}
+render(); load(); setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
