@@ -1,10 +1,10 @@
 {
- "checkedAt": "2026-12-10T22:32:38+00:00",
+ "checkedAt": "2026-12-10T23:17:07+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -17,16 +17,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -50,21 +50,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:57 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW44872829": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -77,16 +77,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -110,21 +110,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:57 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW19817847": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -137,16 +137,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -170,21 +170,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Drop-Off",
+    "text": "Pickup Scan",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:57 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW52561480": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -197,16 +197,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -230,21 +230,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:57 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW83309098": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -257,16 +257,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -290,21 +290,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW45722775": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -317,16 +317,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -350,21 +350,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW41272205": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -377,16 +377,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -410,21 +410,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Mon, Dec 14",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW26491211": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -437,16 +437,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -470,21 +470,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Fri, Dec 18",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW41679035": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -497,16 +497,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -530,21 +530,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW94582601": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -557,16 +557,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -590,21 +590,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Drop-Off",
+    "text": "Pickup Scan",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:57 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW28203984": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -617,16 +617,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -650,21 +650,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Thu, Dec 17",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:57 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZW2J4600331247134": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground",
    "milestones": [
     {
@@ -677,16 +677,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -710,21 +710,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Wed, Dec 16",
+   "etaTime": "11:30 A.M. - 3:30 P.M.",
+   "etaNote": "Day, Month Date between Time - Time",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZW2J4600304865982": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground",
    "milestones": [
     {
@@ -737,16 +737,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -770,21 +770,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Wed, Dec 16",
+   "etaTime": "11:30 A.M. - 3:30 P.M.",
+   "etaNote": "Day, Month Date between Time - Time",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW14039849": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -797,16 +797,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -830,21 +830,21 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Mon, Dec 14",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   },
   "1ZXG9979YW81002823": {
    "state": "transit",
-   "statusText": "Dropped off at a UPS Access Point by Customer",
+   "statusText": "We Have Your Package",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -857,16 +857,16 @@
     {
      "name": "Dropped off at UPS Access Point by Customer",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
@@ -890,16 +890,16 @@
      "time": ""
     }
    ],
-   "eta": null,
-   "etaTime": null,
-   "etaNote": "Estimated delivery date will be available when UPS receives the package.",
+   "eta": "Mon, Dec 14",
+   "etaTime": "cms.stapp.by9pm",
+   "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Dropped off at a UPS Access Point, waiting for UPS pickup",
-    "location": "",
+    "text": "Pickup Scan",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "3:56 P.M."
+    "time": "4:50 P.M."
    }
   }
  }
