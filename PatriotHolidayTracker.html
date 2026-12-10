@@ -38,14 +38,14 @@ p{margin:0;text-wrap:pretty}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:var(--navy);color:var(--ground);padding:28px 0 64px}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:37.09vw;background:url(/assets/patriot-holiday/wave-lines.png) center bottom/100% auto no-repeat;filter:blur(1px);opacity:1;pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:33%;background:url(/assets/patriot-holiday/wave-lines.png) center bottom/100% 100% no-repeat;filter:blur(.5px);opacity:.55;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .bar img{height:40px;width:auto;display:block}
 .bar .tag{font:700 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
 .hero h1{font-size:clamp(44px,7vw,72px);line-height:1.1;letter-spacing:-.006em;margin:72px 0 26px}
 .hero .lede{font-size:20px;line-height:1.4;max-width:46ch;color:#DCE3EA}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:52px;border-top:1px solid rgba(245,245,245,.22)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:52px;border-top:1px solid rgba(245,245,245,.22)}
 .stat{padding:22px 18px 4px 0}
 .stat b{display:block;font:400 56px/1 var(--serif);color:var(--ground)}
 .stat span{display:block;margin-top:10px;font:700 14px/1.25 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:#B9C6D2}
@@ -85,7 +85,8 @@ main{padding:56px 0 24px}
 /* gifts */
 .gifts{background:var(--surface);padding:72px 0 80px}
 .gifts h2{font-size:33px;line-height:1.2;color:var(--teal);margin-bottom:14px}
-.gifts .intro{max-width:56ch;margin-bottom:36px}
+.gifts .intro{max-width:none;margin-bottom:36px}
+.nw{white-space:nowrap}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0}
 .trio figure{margin:0}
 .trio img{display:block;width:100%;height:auto;aspect-ratio:4/5;background:var(--ice)}
@@ -103,11 +104,11 @@ footer .ptm{font-size:14px}
 @media (max-width:720px){
   .wrap{padding:0 18px}
   .hero{padding:20px 0 48px}
-  .hero::after{height:42%;background-size:cover}
+  .hero::after{height:28%}
   .bar img{height:32px}
   .hero h1{margin-top:52px}
   .hero .lede{font-size:18px}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px}
   .stat b{font-size:44px}
   .trio{grid-template-columns:1fr}
   .head{display:none}
@@ -134,7 +135,6 @@ footer .ptm{font-size:14px}
       <div class="stat is-done"><b id="n-delivered">0</b><span>Delivered</span></div>
       <div class="stat"><b id="n-out">0</b><span>Out for delivery</span></div>
       <div class="stat"><b id="n-transit">0</b><span>On the way</span></div>
-      <div class="stat"><b id="n-label">15</b><span>Waiting for first&nbsp;scan</span></div>
     </div>
     <p class="checked" id="checked">Loading the latest from UPS</p>
   </div>
@@ -157,7 +157,7 @@ footer .ptm{font-size:14px}
 <section class="gifts" aria-labelledby="h-gifts">
   <div class="wrap">
     <h2 id="h-gifts">What's in the <span class="u">box</span></h2>
-    <p class="intro">Two sizes went out this year, each packed by hand with Patriot gear and the Merry &amp; Bright holiday&nbsp;card.</p>
+    <p class="intro">Two sizes went out this year, each packed by hand with Patriot gear and the <span class="nw">Merry &amp; Bright holiday card.</span></p>
     <div class="trio">
       <figure>
         <img src="/assets/patriot-holiday/large.webp" alt="Open large gift box with a pocket camera, rangefinder, presentation remote and holiday card" width="1000" height="1250" loading="lazy">
@@ -266,8 +266,8 @@ function render(){
   document.getElementById("h-large").parentElement.hidden = !g.L.length;
   document.getElementById("h-small").parentElement.hidden = !g.S.length;
   const total = g.L.length + g.S.length;
-  for (const k of ["delivered","out","label"]) document.getElementById("n-" + k).textContent = counts[k];
-  document.getElementById("n-transit").textContent = counts.transit + counts.exception;
+  for (const k of ["delivered","out"]) document.getElementById("n-" + k).textContent = counts[k];
+  document.getElementById("n-transit").textContent = counts.transit + counts.exception + counts.label;
   if (DATA && DATA.checkedAt){
     const d = new Date(DATA.checkedAt);
     document.getElementById("checked").textContent = (counts.delivered === total && total ? "Every box has arrived. " : "") +
