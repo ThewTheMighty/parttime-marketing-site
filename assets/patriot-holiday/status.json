@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T23:17:07+00:00",
+ "checkedAt": "2026-12-10T23:36:19+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -51,7 +51,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -111,7 +111,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -171,7 +171,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -231,7 +231,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -291,7 +291,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -351,7 +351,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -411,7 +411,7 @@
     }
    ],
    "eta": "Mon, Dec 14",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -471,7 +471,7 @@
     }
    ],
    "eta": "Fri, Dec 18",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -531,7 +531,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -591,7 +591,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -651,7 +651,7 @@
     }
    ],
    "eta": "Thu, Dec 17",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -711,7 +711,7 @@
     }
    ],
    "eta": "Wed, Dec 16",
-   "etaTime": "11:30 A.M. - 3:30 P.M.",
+   "etaTime": "11:30 AM to 3:30 PM",
    "etaNote": "Day, Month Date between Time - Time",
    "delivered": null,
    "deliveredTime": null,
@@ -771,7 +771,7 @@
     }
    ],
    "eta": "Wed, Dec 16",
-   "etaTime": "11:30 A.M. - 3:30 P.M.",
+   "etaTime": "11:30 AM to 3:30 PM",
    "etaNote": "Day, Month Date between Time - Time",
    "delivered": null,
    "deliveredTime": null,
@@ -831,7 +831,7 @@
     }
    ],
    "eta": "Mon, Dec 14",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
@@ -891,7 +891,7 @@
     }
    ],
    "eta": "Mon, Dec 14",
-   "etaTime": "cms.stapp.by9pm",
+   "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
