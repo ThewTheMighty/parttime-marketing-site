@@ -38,7 +38,7 @@ p{margin:0;text-wrap:pretty}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:var(--navy);color:var(--ground);padding:28px 0 64px}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:33.34%;background:url(/assets/patriot-holiday/wave-lines.png) center bottom/cover no-repeat;filter:blur(1px);opacity:1;pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:37.09vw;background:url(/assets/patriot-holiday/wave-lines.png) center bottom/100% auto no-repeat;filter:blur(1px);opacity:1;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .bar img{height:40px;width:auto;display:block}
@@ -103,6 +103,7 @@ footer .ptm{font-size:14px}
 @media (max-width:720px){
   .wrap{padding:0 18px}
   .hero{padding:20px 0 48px}
+  .hero::after{height:42%;background-size:cover}
   .bar img{height:32px}
   .hero h1{margin-top:52px}
   .hero .lede{font-size:18px}
