@@ -1,18 +1,25 @@
 {
- "checkedAt": "2026-12-10T21:44:14+00:00",
+ "checkedAt": "2026-12-10T22:30:57+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:05 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
@@ -49,23 +56,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:05 P.M."
+    "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW44872829": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:05 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
@@ -102,23 +116,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:05 P.M."
+    "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW19817847": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "transit",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:05 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
@@ -155,23 +176,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "Drop-Off",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "2:05 P.M."
+    "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW52561480": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:05 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
@@ -208,25 +236,32 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:05 P.M."
+    "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW83309098": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:05 P.M."
     },
     {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
+    },
+    {
      "name": "We have your Package",
      "done": false,
      "current": false,
@@ -261,23 +296,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:05 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW45722775": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -314,23 +356,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW41272205": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -367,23 +416,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW26491211": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -420,23 +476,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW41679035": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -473,23 +536,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW94582601": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "transit",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
@@ -526,23 +596,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "Drop-Off",
+    "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:57 P.M."
    }
   },
   "1ZXG9979YW28203984": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:57 P.M."
     },
     {
      "name": "We have your Package",
@@ -579,23 +656,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:57 P.M."
    }
   },
   "1ZW2J4600331247134": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:21 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -632,25 +716,32 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "3:21 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZW2J4600304865982": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "3:21 P.M."
     },
     {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
+    },
+    {
      "name": "We have your Package",
      "done": false,
      "current": false,
@@ -685,23 +776,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "3:21 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW14039849": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -738,23 +836,30 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:56 P.M."
    }
   },
   "1ZXG9979YW81002823": {
-   "state": "label",
-   "statusText": "Shipment Ready for UPS",
+   "state": "exception",
+   "statusText": "Dropped off at a UPS Access Point by Customer",
    "service": "UPS Ground Saver",
    "milestones": [
     {
      "name": "Label Created",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "2:09 P.M."
+    },
+    {
+     "name": "Dropped off at UPS Access Point by Customer",
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "3:56 P.M."
     },
     {
      "name": "We have your Package",
@@ -791,10 +896,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Shipper created a label, UPS has not received the package yet.",
-    "location": "United States",
+    "text": "The UPS Access Point\u2122 location has prepared the package for return to UPS or pickup by UPS.",
+    "location": "",
     "date": "12/10/2026",
-    "time": "2:09 P.M."
+    "time": "3:56 P.M."
    }
   }
  }
