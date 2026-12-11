@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T04:33:18+00:00",
+ "checkedAt": "2026-12-11T05:17:11+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -873,7 +873,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:39 P.M."
+     "time": "10:51 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -896,10 +896,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:39 P.M."
+    "time": "10:51 P.M."
    }
   }
  }
