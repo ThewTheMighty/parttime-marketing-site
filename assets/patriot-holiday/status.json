@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T18:05:55+00:00",
+ "checkedAt": "2026-12-11T19:12:48+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -873,7 +873,7 @@
      "done": true,
      "current": true,
      "date": "12/11/2026",
-     "time": "1:50 A.M."
+     "time": "1:53 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -896,10 +896,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Departed from Facility",
-    "location": "Shreveport, LA, United States",
+    "text": "Arrived at Facility",
+    "location": "Atlanta, GA, United States",
     "date": "12/11/2026",
-    "time": "1:50 A.M."
+    "time": "1:53 P.M."
    }
   }
  }
