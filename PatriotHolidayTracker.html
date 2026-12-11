@@ -153,6 +153,7 @@ footer .ptm{font-size:14px}
           <div class="stat"><b id="n-out">0</b><span>Out for delivery</span></div>
           <div class="stat"><b id="n-transit">0</b><span>On the way</span></div>
         </div>
+        <p class="checked" id="checked">Loading the latest from UPS</p>
       </div>
       <div class="grp">
         <p class="grp-h">Gift baskets <span>&middot; FedEx</span></p>
@@ -161,10 +162,9 @@ footer .ptm{font-size:14px}
           <div class="stat"><b id="k-out">0</b><span>Out for delivery</span></div>
           <div class="stat"><b id="k-transit">0</b><span>On the way</span></div>
         </div>
+        <p class="checked" id="checked-fx">Loading the latest from FedEx</p>
       </div>
     </div>
-    <p class="checked" id="checked">Loading the latest from UPS</p>
-    <p class="checked" id="checked-fx"></p>
   </div>
 </header>
 
@@ -345,7 +345,7 @@ function renderBaskets(){
   if (FX && FX.checkedAt){
     const when = nb(new Date(FX.checkedAt).toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"}));
     const all = c.delivered === BASKETS.length ? "Every basket has arrived. " : "";
-    document.getElementById("checked-fx").textContent = "Baskets last checked with FedEx " + when;
+    document.getElementById("checked-fx").textContent = all + "Last checked with FedEx " + when;
     document.getElementById("checked-strip").textContent = all + "Last checked with FedEx " + when;
   }
 }
@@ -378,7 +378,7 @@ function render(){
   if (DATA && DATA.checkedAt){
     const d = new Date(DATA.checkedAt);
     document.getElementById("checked").textContent = (counts.delivered === total && total ? "Every box has arrived. " : "") +
-      "Boxes last checked with UPS " + nb(d.toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"}));
+      "Last checked with UPS " + nb(d.toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"}));
   }
 }
 async function load(){
