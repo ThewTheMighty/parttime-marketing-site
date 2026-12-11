@@ -1,0 +1,18 @@
+{
+ "checkedAt": "2026-12-11T14:51:00Z",
+ "source": "FedEx tracking, checked by hand",
+ "baskets": {
+  "495920890270": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "1:07 PM"},
+  "495920890317": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "10:47 AM"},
+  "495920890328": {"state": "out", "eta": "12/11/2026"},
+  "495920890339": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "3:03 PM"},
+  "495920890340": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "12:54 PM"},
+  "495920890350": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "12:47 PM"},
+  "495920890361": {"state": "out", "eta": "12/11/2026"},
+  "495920890372": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "10:43 AM"},
+  "495920890383": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "10:44 AM"},
+  "495920890280": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "11:45 AM"},
+  "495920890291": {"state": "delivered", "delivered": "12/10/2026", "deliveredTime": "11:48 AM"},
+  "495920890306": {"state": "transit", "eta": "12/14/2026", "etaTime": "12:20 PM to 4:20 PM", "note": "FedEx moved delivery to Monday. Last seen in Manhattan, KS."}
+ }
+}

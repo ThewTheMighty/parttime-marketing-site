@@ -51,6 +51,15 @@ p{margin:0;text-wrap:pretty}
 .stat span{display:block;margin-top:10px;font:700 14px/1.25 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:#B9C6D2}
 .stat.is-done b{color:var(--lime)}
 .checked{margin-top:22px;font:300 16px/1.3 var(--sans);color:#B9C6D2}
+.checked+.checked{margin-top:4px}
+.tally{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:52px}
+.tally .stats{margin-top:0}
+.grp-h{margin:0 0 14px;font:700 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--cyan)}
+.grp-h span{color:#B9C6D2;font-weight:400}
+.strip{background:var(--navy);color:var(--ground);padding:4px 28px 24px;margin-bottom:20px}
+.strip .stats{margin-top:0;border-top:0}
+.strip .checked{margin-top:14px}
+.when-note{margin-top:8px;font-size:14px;line-height:1.35;color:var(--ink)}
 
 /* boxes */
 main{padding:56px 0 24px}
@@ -104,7 +113,7 @@ footer p{max-width:60ch}
 footer .ptm{font-size:14px}
 
 @media (max-width:1080px){.row,.head,.baskets .row,.baskets .head{grid-template-columns:140px minmax(0,1fr) minmax(0,1fr) 132px}.scan,.head .h-scan{display:none}}
-@media (max-width:980px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))}.tally{grid-template-columns:1fr;gap:32px}}
 @media (max-width:720px){
   .wrap{padding:0 18px}
   .hero{padding:20px 0 48px}
@@ -114,6 +123,7 @@ footer .ptm{font-size:14px}
   .hero .lede{font-size:18px}
   .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 14px}
   .stat b{font-size:44px}
+  .strip{padding:0 18px 20px}
   .trio{grid-template-columns:1fr}
   .head{display:none}
   .row,.baskets .row{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;padding:16px}
@@ -134,13 +144,27 @@ footer .ptm{font-size:14px}
       <span class="tag">Holiday 2026</span>
     </div>
     <h1>Holiday gift <span class="u">tracker</span></h1>
-    <p class="lede">Fifteen gift boxes went to UPS on December 10. This page checks every one with UPS every 10 minutes, so you can see what has arrived and what is still on the&nbsp;way.</p>
-    <div class="stats" aria-live="polite">
-      <div class="stat is-done"><b id="n-delivered">0</b><span>Delivered</span></div>
-      <div class="stat"><b id="n-out">0</b><span>Out for delivery</span></div>
-      <div class="stat"><b id="n-transit">0</b><span>On the way</span></div>
+    <p class="lede">Fifteen gift boxes went to UPS on December&nbsp;10, and twelve snack baskets went to FedEx on December&nbsp;9. This page shows what has arrived and what is still on the&nbsp;way.</p>
+    <div class="tally" aria-live="polite">
+      <div class="grp">
+        <p class="grp-h">Gift boxes <span>&middot; UPS</span></p>
+        <div class="stats">
+          <div class="stat is-done"><b id="n-delivered">0</b><span>Delivered</span></div>
+          <div class="stat"><b id="n-out">0</b><span>Out for delivery</span></div>
+          <div class="stat"><b id="n-transit">0</b><span>On the way</span></div>
+        </div>
+      </div>
+      <div class="grp">
+        <p class="grp-h">Gift baskets <span>&middot; FedEx</span></p>
+        <div class="stats">
+          <div class="stat is-done"><b id="k-delivered">0</b><span>Delivered</span></div>
+          <div class="stat"><b id="k-out">0</b><span>Out for delivery</span></div>
+          <div class="stat"><b id="k-transit">0</b><span>On the way</span></div>
+        </div>
+      </div>
     </div>
     <p class="checked" id="checked">Loading the latest from UPS</p>
+    <p class="checked" id="checked-fx"></p>
   </div>
 </header>
 
@@ -181,7 +205,15 @@ footer .ptm{font-size:14px}
   <div class="wrap">
     <section class="group baskets" aria-labelledby="h-baskets">
       <h2 id="h-baskets">Gift baskets <small id="c-baskets"></small></h2>
-      <p class="intro">Brown's Orchards shipped the snack baskets FedEx Home Delivery from Loganville, PA on December 8. The dates are FedEx's original schedule. Tap Track on FedEx for the live status of each&nbsp;basket.</p>
+      <p class="intro">Brown's Orchards shipped twelve snack baskets from Loganville, PA by FedEx on December&nbsp;9. Basket status is checked against FedEx tracking by hand, so tap Track on FedEx for the very&nbsp;latest.</p>
+      <div class="strip" aria-live="polite">
+        <div class="stats">
+          <div class="stat is-done"><b id="s-delivered">0</b><span>Delivered</span></div>
+          <div class="stat"><b id="s-out">0</b><span>Out for delivery</span></div>
+          <div class="stat"><b id="s-transit">0</b><span>On the way</span></div>
+        </div>
+        <p class="checked" id="checked-strip"></p>
+      </div>
       <ul id="g-baskets" class="list" aria-labelledby="h-baskets"><li class="head" aria-hidden="true"><span>Status</span><span>Recipient</span><span>Delivery</span><span></span></li></ul>
     </section>
   </div>
@@ -191,7 +223,7 @@ footer .ptm{font-size:14px}
   <div class="wrap">
     <div>
       <img src="/assets/patriot-holiday/logo-reversed.svg" alt="Patriot Broadband Technologies" width="216" height="39">
-      <p>Box status comes straight from UPS tracking and refreshes every 10 minutes. Basket buttons open live FedEx tracking. This page is private, so please share the link only with your&nbsp;team.</p>
+      <p>Box status comes straight from UPS tracking and refreshes every 10 minutes. Basket status is checked against FedEx tracking by hand. This page is private, so please share the link only with your&nbsp;team.</p>
     </div>
     <p class="ptm">Built by Part Time&nbsp;Marketing</p>
   </div>
@@ -275,12 +307,24 @@ function card(b, st){
     <div class="act"><a class="btn" href="https://www.ups.com/track?loc=en_US&amp;tracknum=${tn}" target="_blank" rel="noopener">Track on UPS</a><span class="tn">${fmtTn(tn)}</span></div>
   </li>`;
 }
+let FX = null;
+function basketWhen(st, due){
+  if (!st) return "FedEx scheduled " + nb(mdy(due));
+  if (st.state === "delivered") return "Delivered " + nb(mdy(st.delivered)) + (st.deliveredTime ? ", " + nb(st.deliveredTime) : "");
+  if (st.state === "out") return "Arriving " + nb(mdy(st.eta || due));
+  if (st.state === "exception") return "FedEx flagged this basket";
+  return "Expected " + nb(mdy(st.eta || due)) + (st.etaTime ? ", " + st.etaTime : "");
+}
 function basketRow(b){
   const [co, attn, city, tn, due] = b;
-  return `<li class="row shipped">
-    <span class="chip shipped">Shipped Dec 8</span>
+  const st = FX && FX.baskets ? FX.baskets[tn] : null;
+  const state = st ? st.state : "shipped";
+  const step = {shipped:2, transit:3, out:4, delivered:5}[state] || 3;
+  const steps = STEPNAME.map((n,i) => `<li class="${i < step ? "done" : ""}${i === step-1 ? " cur" : ""}"></li>`).join("");
+  return `<li class="row ${state}">
+    <span class="chip ${state}">${st ? (LABEL[state] || "On the way") : "Shipped"}</span>
     <div class="who"><h3>${nowidow(co)}</h3><p class="co">${attn ? esc(attn) + " · " : ""}${esc(city)}</p></div>
-    <div class="del"><p class="when">${nowidow("FedEx scheduled " + nb(mdy(due)))}</p></div>
+    <div class="del"><p class="when">${nowidow(basketWhen(st, due))}</p><ol class="steps" aria-label="Step ${step} of 5">${steps}</ol>${st && st.note ? `<p class="when-note">${nowidow(st.note)}</p>` : ""}</div>
     <div class="act"><a class="btn" href="https://www.fedex.com/fedextrack/?trknbr=${tn}" target="_blank" rel="noopener">Track on FedEx</a><span class="tn">${fmtTn(tn)}</span></div>
   </li>`;
 }
@@ -288,6 +332,29 @@ function renderBaskets(){
   const ul = document.getElementById("g-baskets");
   ul.innerHTML = ul.querySelector(".head").outerHTML + BASKETS.map(basketRow).join("");
   document.getElementById("c-baskets").textContent = BASKETS.length + " baskets";
+  const c = {delivered:0, out:0, transit:0};
+  for (const b of BASKETS){
+    const st = FX && FX.baskets ? FX.baskets[b[3]] : null;
+    const k = st ? st.state : "transit";
+    c[k === "delivered" || k === "out" ? k : "transit"]++;
+  }
+  for (const k of ["delivered","out","transit"]){
+    document.getElementById("k-" + k).textContent = c[k];
+    document.getElementById("s-" + k).textContent = c[k];
+  }
+  if (FX && FX.checkedAt){
+    const when = nb(new Date(FX.checkedAt).toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"}));
+    const all = c.delivered === BASKETS.length ? "Every basket has arrived. " : "";
+    document.getElementById("checked-fx").textContent = "Baskets last checked with FedEx " + when;
+    document.getElementById("checked-strip").textContent = all + "Last checked with FedEx " + when;
+  }
+}
+async function loadFx(){
+  try {
+    const r = await fetch("/assets/patriot-holiday/baskets.json?t=" + Date.now(), {cache:"no-store"});
+    if (r.ok) FX = await r.json();
+  } catch (e) {}
+  renderBaskets();
 }
 let DATA = null;
 function render(){
@@ -311,7 +378,7 @@ function render(){
   if (DATA && DATA.checkedAt){
     const d = new Date(DATA.checkedAt);
     document.getElementById("checked").textContent = (counts.delivered === total && total ? "Every box has arrived. " : "") +
-      "Last checked with UPS " + d.toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"});
+      "Boxes last checked with UPS " + nb(d.toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit", timeZoneName:"short"}));
   }
 }
 async function load(){
@@ -322,7 +389,7 @@ async function load(){
   if (!DATA) document.getElementById("checked").textContent = "UPS status is loading slowly. Every Track on UPS button still works.";
   render();
 }
-renderBaskets(); render(); load(); setInterval(load, 5 * 60 * 1000);
+renderBaskets(); render(); load(); loadFx(); setInterval(() => { load(); loadFx(); }, 5 * 60 * 1000);
 </script>
 </body>
 </html>
