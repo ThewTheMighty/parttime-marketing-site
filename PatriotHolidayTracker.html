@@ -81,6 +81,10 @@ main{padding:56px 0 24px}
 .btn:hover{background:#5DBA00}
 .tn{display:block;margin-top:6px;font:400 11px/1.2 var(--sans);letter-spacing:.03em;color:var(--ink);white-space:nowrap}
 .note{max-width:70ch;font-size:16px;line-height:1.45;color:var(--ink);margin-top:-12px}
+.baskets{margin-top:56px}
+.baskets .intro{max-width:70ch;font-size:16px;line-height:1.45;margin:-6px 0 20px}
+.baskets .row,.baskets .head{grid-template-columns:150px minmax(0,1.3fr) minmax(0,1.3fr) 132px}
+.chip.shipped{background:var(--ice);color:var(--navy)}
 
 /* gifts */
 .gifts{background:var(--surface);padding:72px 0 80px}
@@ -99,7 +103,7 @@ footer img{height:32px;width:auto;display:block;margin-bottom:16px}
 footer p{max-width:60ch}
 footer .ptm{font-size:14px}
 
-@media (max-width:1080px){.row,.head{grid-template-columns:140px minmax(0,1fr) minmax(0,1fr) 132px}.scan,.head .h-scan{display:none}}
+@media (max-width:1080px){.row,.head,.baskets .row,.baskets .head{grid-template-columns:140px minmax(0,1fr) minmax(0,1fr) 132px}.scan,.head .h-scan{display:none}}
 @media (max-width:980px){.trio{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:720px){
   .wrap{padding:0 18px}
@@ -112,7 +116,7 @@ footer .ptm{font-size:14px}
   .stat b{font-size:44px}
   .trio{grid-template-columns:1fr}
   .head{display:none}
-  .row{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;padding:16px}
+  .row,.baskets .row{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;padding:16px}
   .row .chip{grid-column:1;grid-row:1}
   .row .act{grid-column:2;grid-row:1;align-self:start}
   .row .tn{display:none}
@@ -151,6 +155,11 @@ footer .ptm{font-size:14px}
       <ul id="g-small" class="list" aria-labelledby="h-small"><li class="head" aria-hidden="true"><span>Status</span><span>Recipient</span><span>Delivery</span><span class="h-scan">Latest UPS scan</span><span></span></li></ul>
     </section>
     <p class="note">Most boxes ship UPS Ground Saver, so UPS carries them most of the way and the Postal Service makes the final stop. UPS posts a delivery estimate once it scans a box. Every card links to the full UPS tracking&nbsp;page.</p>
+    <section class="group baskets" aria-labelledby="h-baskets">
+      <h2 id="h-baskets">Gift baskets <small id="c-baskets"></small></h2>
+      <p class="intro">Brown's Orchards shipped the snack baskets FedEx Home Delivery from Loganville, PA on December 8. The dates are FedEx's original schedule. Tap Track on FedEx for the live status of each&nbsp;basket.</p>
+      <ul id="g-baskets" class="list" aria-labelledby="h-baskets"><li class="head" aria-hidden="true"><span>Status</span><span>Recipient</span><span>Delivery</span><span></span></li></ul>
+    </section>
   </div>
 </main>
 
@@ -179,7 +188,7 @@ footer .ptm{font-size:14px}
   <div class="wrap">
     <div>
       <img src="/assets/patriot-holiday/logo-reversed.svg" alt="Patriot Broadband Technologies" width="216" height="39">
-      <p>Status comes straight from UPS tracking and refreshes every 10 minutes. This page is private, so please share the link only with your&nbsp;team.</p>
+      <p>Box status comes straight from UPS tracking and refreshes every 10 minutes. Basket buttons open live FedEx tracking. This page is private, so please share the link only with your&nbsp;team.</p>
     </div>
     <p class="ptm">Built by Part Time&nbsp;Marketing</p>
   </div>
@@ -202,6 +211,20 @@ const BOXES = [
   ["S","Steve Thomas","aiNet","Beltsville, MD","1ZW2J4600304865982","Rob Asten"],
   ["S","Jared Goldstein","Comcast Central","Sarasota, FL","1ZXG9979YW14039849","Mike Grice"],
   ["S","Ken Williams","WOW!","Powder Springs, GA","1ZXG9979YW81002823","Mike Grice"]
+];
+const BASKETS = [
+  ["Talkie","","Chestertown, MD","495920890270","12/9/2026"],
+  ["Lightpath","","Bethpage, NY","495920890317","12/9/2026"],
+  ["Greenlight Networks","","Rochester, NY","495920890328","12/10/2026"],
+  ["Armstrong","Attn: Brie Rock","Butler, PA","495920890339","12/9/2026"],
+  ["Zito Media","","Coudersport, PA","495920890340","12/9/2026"],
+  ["Shentel","","Edinburg, VA","495920890350","12/9/2026"],
+  ["Omni Fiber","","Mason, OH","495920890361","12/10/2026"],
+  ["Antietam Broadband","","Hagerstown, MD","495920890372","12/9/2026"],
+  ["Brightspeed","","Carlisle, PA","495920890383","12/9/2026"],
+  ["Blue Ridge","","Palmerton, PA","495920890280","12/9/2026"],
+  ["DQE Communications","","Pittsburgh, PA","495920890291","12/9/2026"],
+  ["WOW!","","Englewood, CO","495920890306","12/11/2026"]
 ];
 const LABEL = {delivered:"Delivered", out:"Out for delivery", transit:"On the way", label:"Label created", exception:"Needs a look"};
 const STEP = {label:1, transit:3, out:4, delivered:5};
@@ -249,6 +272,20 @@ function card(b, st){
     <div class="act"><a class="btn" href="https://www.ups.com/track?loc=en_US&amp;tracknum=${tn}" target="_blank" rel="noopener">Track on UPS</a><span class="tn">${fmtTn(tn)}</span></div>
   </li>`;
 }
+function basketRow(b){
+  const [co, attn, city, tn, due] = b;
+  return `<li class="row shipped">
+    <span class="chip shipped">Shipped Dec 8</span>
+    <div class="who"><h3>${nowidow(co)}</h3><p class="co">${attn ? esc(attn) + " · " : ""}${esc(city)}</p></div>
+    <div class="del"><p class="when">${nowidow("FedEx scheduled " + nb(mdy(due)))}</p></div>
+    <div class="act"><a class="btn" href="https://www.fedex.com/fedextrack/?trknbr=${tn}" target="_blank" rel="noopener">Track on FedEx</a><span class="tn">${fmtTn(tn)}</span></div>
+  </li>`;
+}
+function renderBaskets(){
+  const ul = document.getElementById("g-baskets");
+  ul.innerHTML = ul.querySelector(".head").outerHTML + BASKETS.map(basketRow).join("");
+  document.getElementById("c-baskets").textContent = BASKETS.length + " baskets";
+}
 let DATA = null;
 function render(){
   const boxes = (DATA && DATA.boxes) || {};
@@ -282,7 +319,7 @@ async function load(){
   if (!DATA) document.getElementById("checked").textContent = "UPS status is loading slowly. Every Track on UPS button still works.";
   render();
 }
-render(); load(); setInterval(load, 5 * 60 * 1000);
+renderBaskets(); render(); load(); setInterval(load, 5 * 60 * 1000);
 </script>
 </body>
 </html>
