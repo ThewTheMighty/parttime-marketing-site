@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T01:48:56+00:00",
+ "checkedAt": "2026-12-11T02:43:55+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -244,7 +244,7 @@
   },
   "1ZXG9979YW83309098": {
    "state": "transit",
-   "statusText": "We Have Your Package",
+   "statusText": "On the Way",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -264,16 +264,16 @@
     {
      "name": "We have your Package",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "8:39 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -296,10 +296,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Pickup Scan",
+    "text": "Arrived at Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "4:50 P.M."
+    "time": "8:39 P.M."
    }
   },
   "1ZXG9979YW45722775": {
@@ -484,7 +484,7 @@
   },
   "1ZXG9979YW41679035": {
    "state": "transit",
-   "statusText": "We Have Your Package",
+   "statusText": "On the Way",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -504,16 +504,16 @@
     {
      "name": "We have your Package",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "8:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -536,10 +536,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Pickup Scan",
+    "text": "Arrived at Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "4:50 P.M."
+    "time": "8:40 P.M."
    }
   },
   "1ZXG9979YW94582601": {
@@ -664,7 +664,7 @@
   },
   "1ZW2J4600331247134": {
    "state": "transit",
-   "statusText": "We Have Your Package",
+   "statusText": "On the Way",
    "service": "UPS Ground",
    "milestones": [
     {
@@ -684,16 +684,16 @@
     {
      "name": "We have your Package",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "8:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -716,15 +716,15 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Pickup Scan",
+    "text": "Arrived at Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "4:50 P.M."
+    "time": "8:40 P.M."
    }
   },
   "1ZW2J4600304865982": {
    "state": "transit",
-   "statusText": "We Have Your Package",
+   "statusText": "On the Way",
    "service": "UPS Ground",
    "milestones": [
     {
@@ -744,16 +744,16 @@
     {
      "name": "We have your Package",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "8:41 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -776,15 +776,15 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Pickup Scan",
+    "text": "Arrived at Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "4:50 P.M."
+    "time": "8:41 P.M."
    }
   },
   "1ZXG9979YW14039849": {
    "state": "transit",
-   "statusText": "We Have Your Package",
+   "statusText": "On the Way",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -804,16 +804,16 @@
     {
      "name": "We have your Package",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "8:36 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -830,21 +830,21 @@
      "time": ""
     }
    ],
-   "eta": "Mon, Dec 14",
+   "eta": "Tue, Dec 15",
    "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Pickup Scan",
+    "text": "Arrived at Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "4:50 P.M."
+    "time": "8:36 P.M."
    }
   },
   "1ZXG9979YW81002823": {
    "state": "transit",
-   "statusText": "We Have Your Package",
+   "statusText": "On the Way",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -864,16 +864,16 @@
     {
      "name": "We have your Package",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/10/2026",
      "time": "4:50 P.M."
     },
     {
      "name": "On the Way",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/10/2026",
+     "time": "8:39 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -890,16 +890,16 @@
      "time": ""
     }
    ],
-   "eta": "Mon, Dec 14",
+   "eta": "Tue, Dec 15",
    "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Pickup Scan",
+    "text": "Arrived at Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "4:50 P.M."
+    "time": "8:39 P.M."
    }
   }
  }
