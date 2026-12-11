@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T05:17:11+00:00",
+ "checkedAt": "2026-12-11T06:00:53+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -33,7 +33,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:44 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -56,10 +56,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:44 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW44872829": {
@@ -93,7 +93,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:42 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -116,10 +116,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:42 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW19817847": {
@@ -213,7 +213,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:50 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -236,10 +236,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:50 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW83309098": {
@@ -333,7 +333,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:42 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -356,10 +356,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:42 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW41272205": {
@@ -513,7 +513,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:40 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -536,10 +536,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:40 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW94582601": {
@@ -573,7 +573,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:44 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -596,10 +596,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:44 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW28203984": {
@@ -633,7 +633,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:51 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -656,10 +656,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:51 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZW2J4600331247134": {
@@ -693,7 +693,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:40 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -716,10 +716,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:40 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZW2J4600304865982": {
@@ -753,7 +753,7 @@
      "done": true,
      "current": true,
      "date": "12/10/2026",
-     "time": "8:41 P.M."
+     "time": "11:40 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -776,10 +776,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Dallas, TX, United States",
     "date": "12/10/2026",
-    "time": "8:41 P.M."
+    "time": "11:40 P.M."
    }
   },
   "1ZXG9979YW14039849": {
