@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T03:08:56+00:00",
+ "checkedAt": "2026-12-12T21:47:12+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -364,7 +364,7 @@
   },
   "1ZXG9979YW41272205": {
    "state": "transit",
-   "statusText": "On the Way",
+   "statusText": "Transferred to Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -391,16 +391,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
-     "date": "12/11/2026",
-     "time": "2:02 P.M."
+     "current": false,
+     "date": "12/12/2026",
+     "time": "4:23 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Transferred to Local Post office",
+     "done": true,
+     "current": true,
+     "date": "12/12/2026",
+     "time": "12:21 P.M."
     },
     {
      "name": "Delivery",
@@ -416,10 +416,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Processing at UPS Facility",
+    "text": "Received by the local post office",
     "location": "Commerce City, CO, United States",
-    "date": "12/11/2026",
-    "time": "2:02 P.M."
+    "date": "12/12/2026",
+    "time": "12:21 P.M."
    }
   },
   "1ZXG9979YW26491211": {
@@ -784,7 +784,7 @@
   },
   "1ZXG9979YW14039849": {
    "state": "transit",
-   "statusText": "On the Way",
+   "statusText": "Transferred to Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -811,16 +811,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
-     "date": "12/11/2026",
-     "time": "9:49 P.M."
+     "current": false,
+     "date": "12/12/2026",
+     "time": "3:42 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Transferred to Local Post office",
+     "done": true,
+     "current": true,
+     "date": "12/12/2026",
+     "time": "11:54 A.M."
     },
     {
      "name": "Delivery",
@@ -830,21 +830,21 @@
      "time": ""
     }
    ],
-   "eta": "Tue, Dec 15",
+   "eta": "Mon, Dec 14",
    "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Departed from Facility",
-    "location": "Jacksonville, FL, United States",
-    "date": "12/11/2026",
-    "time": "9:49 P.M."
+    "text": "Package transferred to post office",
+    "location": "",
+    "date": "12/12/2026",
+    "time": "11:54 A.M."
    }
   },
   "1ZXG9979YW81002823": {
    "state": "transit",
-   "statusText": "On the Way",
+   "statusText": "Transferred to Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -871,16 +871,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
-     "date": "12/11/2026",
-     "time": "1:53 P.M."
+     "current": false,
+     "date": "12/12/2026",
+     "time": "6:00 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Transferred to Local Post office",
+     "done": true,
+     "current": true,
+     "date": "12/12/2026",
+     "time": "12:05 P.M."
     },
     {
      "name": "Delivery",
@@ -890,16 +890,16 @@
      "time": ""
     }
    ],
-   "eta": "Tue, Dec 15",
+   "eta": "Mon, Dec 14",
    "etaTime": "by 9 PM",
    "etaNote": "Day, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
-    "location": "Atlanta, GA, United States",
-    "date": "12/11/2026",
-    "time": "1:53 P.M."
+    "text": "Package transferred to post office",
+    "location": "",
+    "date": "12/12/2026",
+    "time": "12:05 P.M."
    }
   }
  }
