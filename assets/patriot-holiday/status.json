@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T21:47:12+00:00",
+ "checkedAt": "2026-12-12T22:42:00+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -880,7 +880,7 @@
      "done": true,
      "current": true,
      "date": "12/12/2026",
-     "time": "12:05 P.M."
+     "time": "5:06 P.M."
     },
     {
      "name": "Delivery",
@@ -896,10 +896,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Package transferred to post office",
+    "text": "Received by the local post office",
     "location": "",
     "date": "12/12/2026",
-    "time": "12:05 P.M."
+    "time": "5:06 P.M."
    }
   }
  }
