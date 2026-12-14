@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-14T15:56:47+00:00",
+ "checkedAt": "2026-12-14T16:52:04+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -843,8 +843,8 @@
    }
   },
   "1ZXG9979YW81002823": {
-   "state": "transit",
-   "statusText": "Transferred to Local Post Office",
+   "state": "delivered",
+   "statusText": "Delivered by Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -878,28 +878,28 @@
     {
      "name": "Transferred to Local Post office",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/12/2026",
      "time": "5:06 P.M."
     },
     {
-     "name": "Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Delivered",
+     "done": true,
+     "current": true,
+     "date": "12/14/2026",
+     "time": "11:18 A.M."
     }
    ],
-   "eta": "Tod, Dec 14",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
-   "delivered": null,
-   "deliveredTime": null,
+   "eta": null,
+   "etaTime": "11:18 AM",
+   "etaNote": "Delivered On Day, Month Date at Time - Delivered to a locker",
+   "delivered": "Mon, Dec 14",
+   "deliveredTime": "11:18 A.M.",
    "lastScan": {
-    "text": "Received by the local post office",
+    "text": "Package delivered by local post office",
     "location": "",
-    "date": "12/12/2026",
-    "time": "5:06 P.M."
+    "date": "12/14/2026",
+    "time": "11:18 A.M."
    }
   }
  }
