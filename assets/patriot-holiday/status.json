@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T01:39:49+00:00",
+ "checkedAt": "2026-12-15T01:50:46+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -363,8 +363,8 @@
    }
   },
   "1ZXG9979YW41272205": {
-   "state": "transit",
-   "statusText": "Transferred to Local Post Office",
+   "state": "exception",
+   "statusText": "Post Office Attempted Delivery",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -398,9 +398,16 @@
     {
      "name": "Transferred to Local Post office",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/12/2026",
      "time": "12:21 P.M."
+    },
+    {
+     "name": "Post Office Attempted Delivery",
+     "done": true,
+     "current": true,
+     "date": "12/14/2026",
+     "time": "6:21 P.M."
     },
     {
      "name": "Delivery",
@@ -416,10 +423,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Received by the local post office",
+    "text": "The post office attempted to deliver your UPS Ground Saver package and left a delivery notice with instructions.",
     "location": "Commerce City, CO, United States",
-    "date": "12/12/2026",
-    "time": "12:21 P.M."
+    "date": "12/14/2026",
+    "time": "6:21 P.M."
    }
   },
   "1ZXG9979YW26491211": {
