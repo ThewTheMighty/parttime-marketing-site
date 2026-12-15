@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T06:03:04+00:00",
+ "checkedAt": "2026-12-15T07:08:31+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -417,9 +417,9 @@
      "time": ""
     }
    ],
-   "eta": "Tod, Dec 14",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
+   "eta": null,
+   "etaTime": null,
+   "etaNote": "Your package is still on the way and we are actively working to get you a new delivery date.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
