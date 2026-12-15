@@ -1,8 +1,6 @@
 {
- "checkedAt": "2026-12-15T17:32:38+00:00",
- "failed": [
-  "1ZXG9979YW41679035"
- ],
+ "checkedAt": "2026-12-15T17:43:47+00:00",
+ "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
    "state": "transit",
@@ -642,7 +640,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "12:30 A.M."
+     "time": "12:15 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -665,10 +663,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Middletown, PA, United States",
     "date": "12/15/2026",
-    "time": "12:30 A.M."
+    "time": "12:15 P.M."
    }
   },
   "1ZW2J4600331247134": {
@@ -702,7 +700,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "12:30 A.M."
+     "time": "12:15 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -725,10 +723,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Middletown, PA, United States",
     "date": "12/15/2026",
-    "time": "12:30 A.M."
+    "time": "12:15 P.M."
    }
   },
   "1ZW2J4600304865982": {
@@ -762,7 +760,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "12:30 A.M."
+     "time": "12:15 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -785,10 +783,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Middletown, PA, United States",
     "date": "12/15/2026",
-    "time": "12:30 A.M."
+    "time": "12:15 P.M."
    }
   },
   "1ZXG9979YW14039849": {
