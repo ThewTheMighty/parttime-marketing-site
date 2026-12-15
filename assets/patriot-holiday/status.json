@@ -1,6 +1,8 @@
 {
- "checkedAt": "2026-12-15T17:43:47+00:00",
- "failed": [],
+ "checkedAt": "2026-12-15T19:00:47+00:00",
+ "failed": [
+  "1ZXG9979YW45722775"
+ ],
  "boxes": {
   "1ZXG9979YW68398431": {
    "state": "transit",
@@ -459,8 +461,8 @@
      "name": "On the Way",
      "done": true,
      "current": true,
-     "date": "12/11/2026",
-     "time": "12:16 A.M."
+     "date": "12/15/2026",
+     "time": "10:31 A.M."
     },
     {
      "name": "Out for Delivery",
@@ -483,10 +485,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Departed from Facility",
-    "location": "Dallas, TX, United States",
-    "date": "12/11/2026",
-    "time": "12:16 A.M."
+    "text": "Arrived at Facility",
+    "location": "Portland, OR, United States",
+    "date": "12/15/2026",
+    "time": "10:31 A.M."
    }
   },
   "1ZXG9979YW41679035": {
