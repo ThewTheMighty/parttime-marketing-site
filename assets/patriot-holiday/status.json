@@ -1,8 +1,6 @@
 {
- "checkedAt": "2026-12-16T16:06:17+00:00",
- "failed": [
-  "1ZXG9979YW14039849"
- ],
+ "checkedAt": "2026-12-16T18:17:15+00:00",
+ "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
    "state": "out",
@@ -125,8 +123,8 @@
    }
   },
   "1ZXG9979YW19817847": {
-   "state": "out",
-   "statusText": "Out for Delivery",
+   "state": "delivered",
+   "statusText": "Delivered",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -160,33 +158,33 @@
     {
      "name": "Out for Delivery",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "9:17 A.M."
     },
     {
-     "name": "Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Delivered",
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "11:23 A.M."
     }
    ],
-   "eta": "Tod, Dec 16",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
-   "delivered": null,
-   "deliveredTime": null,
+   "eta": null,
+   "etaTime": "11:23 AM",
+   "etaNote": "Delivered On Day, Month Date at Time - Inside Delivery",
+   "delivered": "Wed, Dec 16",
+   "deliveredTime": "11:23 A.M.",
    "lastScan": {
-    "text": "Out For Delivery Today",
-    "location": "Wells, ME, United States",
+    "text": "DELIVERED",
+    "location": "ROCHESTER, NH, US",
     "date": "12/16/2026",
-    "time": "9:17 A.M."
+    "time": "11:23 A.M."
    }
   },
   "1ZXG9979YW52561480": {
    "state": "transit",
-   "statusText": "On the Way",
+   "statusText": "Transferred to Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -213,16 +211,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "4:56 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Transferred to Local Post office",
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "11:58 A.M."
     },
     {
      "name": "Delivery",
@@ -238,15 +236,15 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Processing at UPS Facility",
-    "location": "Easton, MD, United States",
+    "text": "Received by the local post office",
+    "location": "",
     "date": "12/16/2026",
-    "time": "4:56 A.M."
+    "time": "11:58 A.M."
    }
   },
   "1ZXG9979YW83309098": {
    "state": "transit",
-   "statusText": "On the Way",
+   "statusText": "Transferred to Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -273,16 +271,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "9:35 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Transferred to Local Post office",
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "12:33 P.M."
     },
     {
      "name": "Delivery",
@@ -298,15 +296,15 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Processing at UPS Facility",
-    "location": "Williston, VT, United States",
+    "text": "Package transferred to post office",
+    "location": "",
     "date": "12/16/2026",
-    "time": "9:35 A.M."
+    "time": "12:33 P.M."
    }
   },
   "1ZXG9979YW45722775": {
    "state": "transit",
-   "statusText": "On the Way",
+   "statusText": "Transferred to Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -333,16 +331,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "6:28 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Transferred to Local Post office",
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "10:20 A.M."
     },
     {
      "name": "Delivery",
@@ -358,10 +356,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Processing at UPS Facility",
-    "location": "Easton, MD, United States",
+    "text": "Package transferred to post office",
+    "location": "",
     "date": "12/16/2026",
-    "time": "6:28 A.M."
+    "time": "10:20 A.M."
    }
   },
   "1ZXG9979YW41272205": {
@@ -432,8 +430,8 @@
    }
   },
   "1ZXG9979YW26491211": {
-   "state": "transit",
-   "statusText": "Loaded on Delivery Vehicle",
+   "state": "out",
+   "statusText": "Out for Delivery",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -460,16 +458,16 @@
     {
      "name": "On the Way",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "6:28 A.M."
     },
     {
      "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "9:06 A.M."
     },
     {
      "name": "Delivery",
@@ -485,15 +483,15 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Loaded on Delivery Vehicle",
+    "text": "Out For Delivery Today",
     "location": "Everett, WA, United States",
     "date": "12/16/2026",
-    "time": "6:28 A.M."
+    "time": "9:06 A.M."
    }
   },
   "1ZXG9979YW41679035": {
-   "state": "out",
-   "statusText": "Out for Delivery",
+   "state": "delivered",
+   "statusText": "Delivered",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -527,33 +525,33 @@
     {
      "name": "Out for Delivery",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "9:34 A.M."
     },
     {
-     "name": "Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Delivered",
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "11:00 A.M."
     }
    ],
-   "eta": "Tod, Dec 16",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
-   "delivered": null,
-   "deliveredTime": null,
+   "eta": null,
+   "etaTime": "11:00 AM",
+   "etaNote": "Delivered On Day, Month Date at Time Met Customer",
+   "delivered": "Wed, Dec 16",
+   "deliveredTime": "11:00 A.M.",
    "lastScan": {
-    "text": "Out For Delivery Today",
-    "location": "Waldorf, MD, United States",
+    "text": "DELIVERED",
+    "location": "HOLLYWOOD, MD, US",
     "date": "12/16/2026",
-    "time": "9:34 A.M."
+    "time": "11:00 A.M."
    }
   },
   "1ZXG9979YW94582601": {
-   "state": "out",
-   "statusText": "Out for Delivery",
+   "state": "delivered",
+   "statusText": "Delivered",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -587,28 +585,28 @@
     {
      "name": "Out for Delivery",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "9:34 A.M."
     },
     {
-     "name": "Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Delivered",
+     "done": true,
+     "current": true,
+     "date": "12/16/2026",
+     "time": "11:00 A.M."
     }
    ],
-   "eta": "Tod, Dec 16",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
-   "delivered": null,
-   "deliveredTime": null,
+   "eta": null,
+   "etaTime": "11:00 AM",
+   "etaNote": "Delivered On Day, Month Date at Time Met Customer",
+   "delivered": "Wed, Dec 16",
+   "deliveredTime": "11:00 A.M.",
    "lastScan": {
-    "text": "Out For Delivery Today",
-    "location": "Waldorf, MD, United States",
+    "text": "DELIVERED",
+    "location": "HOLLYWOOD, MD, US",
     "date": "12/16/2026",
-    "time": "9:34 A.M."
+    "time": "11:00 A.M."
    }
   },
   "1ZXG9979YW28203984": {
