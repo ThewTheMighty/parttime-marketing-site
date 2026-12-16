@@ -1,6 +1,9 @@
 {
- "checkedAt": "2026-12-15T19:57:59+00:00",
- "failed": [],
+ "checkedAt": "2026-12-16T06:36:15+00:00",
+ "failed": [
+  "1ZXG9979YW41272205",
+  "1ZXG9979YW94582601"
+ ],
  "boxes": {
   "1ZXG9979YW68398431": {
    "state": "transit",
@@ -93,7 +96,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "2:14 P.M."
+     "time": "4:05 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -116,10 +119,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Departed from Facility",
-    "location": "Middletown, PA, United States",
+    "text": "Arrived at Facility",
+    "location": "Hagerstown, MD, United States",
     "date": "12/15/2026",
-    "time": "2:14 P.M."
+    "time": "4:05 P.M."
    }
   },
   "1ZXG9979YW19817847": {
@@ -153,7 +156,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "11:37 A.M."
+     "time": "8:47 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -177,9 +180,9 @@
    "deliveredTime": null,
    "lastScan": {
     "text": "Arrived at Facility",
-    "location": "Chelmsford, MA, United States",
+    "location": "Wells, ME, United States",
     "date": "12/15/2026",
-    "time": "11:37 A.M."
+    "time": "8:47 P.M."
    }
   },
   "1ZXG9979YW52561480": {
@@ -520,7 +523,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "12:30 A.M."
+     "time": "6:36 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -537,16 +540,16 @@
      "time": ""
     }
    ],
-   "eta": "Thu, Dec 17",
+   "eta": "Tom, Dec 17",
    "etaTime": "by 9 PM",
-   "etaNote": "Day, Month Date by 9:00 P.M.",
+   "etaNote": "Tomorrow, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Departed from Facility",
     "location": "Middletown, PA, United States",
     "date": "12/15/2026",
-    "time": "12:30 A.M."
+    "time": "6:36 P.M."
    }
   },
   "1ZXG9979YW94582601": {
@@ -610,7 +613,7 @@
    }
   },
   "1ZXG9979YW28203984": {
-   "state": "transit",
+   "state": "exception",
    "statusText": "On the Way",
    "service": "UPS Ground Saver",
    "milestones": [
@@ -640,7 +643,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "2:38 P.M."
+     "time": "6:19 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -657,16 +660,16 @@
      "time": ""
     }
    ],
-   "eta": "Thu, Dec 17",
-   "etaTime": "by 9 PM",
-   "etaNote": "Day, Month Date by 9:00 P.M.",
+   "eta": null,
+   "etaTime": null,
+   "etaNote": "Your package is still on the way and we are actively working to get you a new delivery date.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "UPS will be in your area and will deliver your package a day early.",
     "location": "Laurel, MD, United States",
     "date": "12/15/2026",
-    "time": "2:38 P.M."
+    "time": "6:19 P.M."
    }
   },
   "1ZW2J4600331247134": {
@@ -700,7 +703,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "2:38 P.M."
+     "time": "6:00 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -717,16 +720,16 @@
      "time": ""
     }
    ],
-   "eta": "Tom, Dec 16",
-   "etaTime": "11:30 AM to 3:30 PM",
+   "eta": "Tom, Dec 17",
+   "etaTime": "11:00 AM to 3:00 PM",
    "etaNote": "Tomorrow, Month Date between Time - Time",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Processing at UPS Facility",
     "location": "Laurel, MD, United States",
     "date": "12/15/2026",
-    "time": "2:38 P.M."
+    "time": "6:00 P.M."
    }
   },
   "1ZW2J4600304865982": {
@@ -760,7 +763,7 @@
      "done": true,
      "current": true,
      "date": "12/15/2026",
-     "time": "2:38 P.M."
+     "time": "5:55 P.M."
     },
     {
      "name": "Out for Delivery",
@@ -777,16 +780,16 @@
      "time": ""
     }
    ],
-   "eta": "Tom, Dec 16",
-   "etaTime": "11:30 AM to 3:30 PM",
+   "eta": "Tom, Dec 17",
+   "etaTime": "11:00 AM to 3:00 PM",
    "etaNote": "Tomorrow, Month Date between Time - Time",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Arrived at Facility",
+    "text": "Processing at UPS Facility",
     "location": "Laurel, MD, United States",
     "date": "12/15/2026",
-    "time": "2:38 P.M."
+    "time": "5:55 P.M."
    }
   },
   "1ZXG9979YW14039849": {
