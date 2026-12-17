@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-17T20:03:16+00:00",
+ "checkedAt": "2026-12-17T20:14:08+00:00",
  "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -243,8 +243,8 @@
    }
   },
   "1ZXG9979YW83309098": {
-   "state": "transit",
-   "statusText": "Transferred to Local Post Office",
+   "state": "delivered",
+   "statusText": "Delivered by Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -278,33 +278,33 @@
     {
      "name": "Transferred to Local Post office",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/16/2026",
      "time": "12:43 P.M."
     },
     {
-     "name": "Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Delivered",
+     "done": true,
+     "current": true,
+     "date": "12/17/2026",
+     "time": "2:20 P.M."
     }
    ],
-   "eta": "Tod, Dec 17",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
-   "delivered": null,
-   "deliveredTime": null,
+   "eta": null,
+   "etaTime": "2:20 PM",
+   "etaNote": "Delivered On Day, Month Date at Time Front Door",
+   "delivered": "Thu, Dec 17",
+   "deliveredTime": "2:20 P.M.",
    "lastScan": {
-    "text": "Received by the local post office",
+    "text": "Package delivered by local post office",
     "location": "",
-    "date": "12/16/2026",
-    "time": "12:43 P.M."
+    "date": "12/17/2026",
+    "time": "2:20 P.M."
    }
   },
   "1ZXG9979YW45722775": {
-   "state": "transit",
-   "statusText": "On the Way",
+   "state": "delivered",
+   "statusText": "Delivered by Local Post Office",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -329,6 +329,13 @@
      "time": "4:50 P.M."
     },
     {
+     "name": "On the Way",
+     "done": true,
+     "current": false,
+     "date": "12/16/2026",
+     "time": "6:28 A.M."
+    },
+    {
      "name": "Transferred to Local Post office",
      "done": true,
      "current": false,
@@ -336,37 +343,30 @@
      "time": "1:09 P.M."
     },
     {
-     "name": "On the Way",
+     "name": "Out for Delivery",
      "done": true,
-     "current": true,
+     "current": false,
      "date": "12/17/2026",
      "time": "4:19 A.M."
     },
     {
-     "name": "Out for Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
-    },
-    {
-     "name": "Delivery",
-     "done": false,
-     "current": false,
-     "date": "",
-     "time": ""
+     "name": "Delivered",
+     "done": true,
+     "current": true,
+     "date": "12/17/2026",
+     "time": "2:08 P.M."
     }
    ],
-   "eta": "Tod, Dec 17",
-   "etaTime": "by 9 PM",
-   "etaNote": "Today, Month Date by 9:00 P.M.",
-   "delivered": null,
-   "deliveredTime": null,
+   "eta": null,
+   "etaTime": "2:08 PM",
+   "etaNote": "Delivered On Day, Month Date at Time Front Door",
+   "delivered": "Thu, Dec 17",
+   "deliveredTime": "2:08 P.M.",
    "lastScan": {
-    "text": "Processing at UPS Facility",
+    "text": "Package delivered by local post office",
     "location": "",
     "date": "12/17/2026",
-    "time": "4:19 A.M."
+    "time": "2:08 P.M."
    }
   },
   "1ZXG9979YW41272205": {
