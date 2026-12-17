@@ -1,7 +1,8 @@
 {
- "checkedAt": "2026-12-17T02:46:30+00:00",
+ "checkedAt": "2026-12-17T05:57:24+00:00",
  "failed": [
-  "1ZXG9979YW26491211"
+  "1ZXG9979YW52561480",
+  "1ZXG9979YW83309098"
  ],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -112,9 +113,9 @@
      "time": ""
     }
    ],
-   "eta": "Tom, Dec 17",
+   "eta": "Tod, Dec 17",
    "etaTime": "by 9 PM",
-   "etaNote": "Tomorrow, Month Date by 9:00 P.M.",
+   "etaNote": "Today, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
@@ -352,9 +353,9 @@
      "time": ""
     }
    ],
-   "eta": "Tom, Dec 17",
+   "eta": "Tod, Dec 17",
    "etaTime": "by 9 PM",
-   "etaNote": "Tomorrow, Month Date by 9:00 P.M.",
+   "etaNote": "Today, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
@@ -481,7 +482,7 @@
    ],
    "eta": null,
    "etaTime": "10:17 AM",
-   "etaNote": "Delivered On Day, Month Date at Time",
+   "etaNote": "Delivered On Day, Month Date at Time Met Customer",
    "delivered": "Wed, Dec 16",
    "deliveredTime": "10:17 A.M.",
    "lastScan": {
