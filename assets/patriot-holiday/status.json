@@ -1,8 +1,7 @@
 {
- "checkedAt": "2026-12-17T05:57:24+00:00",
+ "checkedAt": "2026-12-17T13:33:37+00:00",
  "failed": [
-  "1ZXG9979YW52561480",
-  "1ZXG9979YW83309098"
+  "1ZXG9979YW26491211"
  ],
  "boxes": {
   "1ZXG9979YW68398431": {
@@ -233,9 +232,9 @@
      "time": ""
     }
    ],
-   "eta": "Tom, Dec 17",
+   "eta": "Tod, Dec 17",
    "etaTime": "by 9 PM",
-   "etaNote": "Tomorrow, Month Date by 9:00 P.M.",
+   "etaNote": "Today, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
@@ -293,9 +292,9 @@
      "time": ""
     }
    ],
-   "eta": "Tom, Dec 17",
+   "eta": "Tod, Dec 17",
    "etaTime": "by 9 PM",
-   "etaNote": "Tomorrow, Month Date by 9:00 P.M.",
+   "etaNote": "Today, Month Date by 9:00 P.M.",
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
@@ -307,7 +306,7 @@
   },
   "1ZXG9979YW45722775": {
    "state": "transit",
-   "statusText": "Transferred to Local Post Office",
+   "statusText": "On the Way",
    "service": "UPS Ground Saver",
    "milestones": [
     {
@@ -332,18 +331,25 @@
      "time": "4:50 P.M."
     },
     {
-     "name": "On the Way",
+     "name": "Transferred to Local Post office",
      "done": true,
      "current": false,
      "date": "12/16/2026",
-     "time": "6:28 A.M."
+     "time": "1:09 P.M."
     },
     {
-     "name": "Transferred to Local Post office",
+     "name": "On the Way",
      "done": true,
      "current": true,
-     "date": "12/16/2026",
-     "time": "1:09 P.M."
+     "date": "12/17/2026",
+     "time": "4:19 A.M."
+    },
+    {
+     "name": "Out for Delivery",
+     "done": false,
+     "current": false,
+     "date": "",
+     "time": ""
     },
     {
      "name": "Delivery",
@@ -359,10 +365,10 @@
    "delivered": null,
    "deliveredTime": null,
    "lastScan": {
-    "text": "Package received into postal network",
+    "text": "Processing at UPS Facility",
     "location": "",
-    "date": "12/16/2026",
-    "time": "1:09 P.M."
+    "date": "12/17/2026",
+    "time": "4:19 A.M."
    }
   },
   "1ZXG9979YW41272205": {
