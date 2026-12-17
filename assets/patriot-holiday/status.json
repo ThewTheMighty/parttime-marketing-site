@@ -1,8 +1,6 @@
 {
- "checkedAt": "2026-12-17T13:33:37+00:00",
- "failed": [
-  "1ZXG9979YW26491211"
- ],
+ "checkedAt": "2026-12-17T15:21:26+00:00",
+ "failed": [],
  "boxes": {
   "1ZXG9979YW68398431": {
    "state": "delivered",
